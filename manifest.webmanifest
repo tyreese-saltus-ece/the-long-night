@@ -1,0 +1,30 @@
+{
+  "name": "THE LONG NIGHT",
+  "short_name": "Long Night",
+  "description": "A boss fight against Saint Nicolas. Head Elf, Rudolph, Mrs. Claus, Santa, then the Grinch.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#07111D",
+  "theme_color": "#07111D",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
